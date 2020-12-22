@@ -6,7 +6,7 @@ What I learned from the newer Tuner Apps available on the market is, they should
 
 Instead of just doing fft, this tuner uses the yin implementation from tarsos dsp, thanx to you guys over at belgium ! Really every user of this app should buy you a big mug of coffee :-)))
 
-A great improvement of yin algorithm compared to just bare fft is, you get less false harmonics. 
+A great improvement of yin algorithm compared to just bare fft is, you get less false harmonics. Where most tuners fail is recognition of the fundamental pitch of low notes on the guitar. Try this one, most likely it will work if background noise subsides :-)
 
 With the downward flowing histogram of pitch, the user gets an intuitive grip on what 
 is going on while in the process of tuning the instrument.
