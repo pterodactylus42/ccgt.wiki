@@ -16,8 +16,8 @@ is going on while in the process of tuning the instrument.
 greetings, and don't forget to play your guitar.
 
 
-  ____ ____ ____ _____ 
- / ___/ ___/ ___|_   _|
-| |  | |  | |  _  | |  
-| |__| |__| |_| | | |  
- \____\____\____| |_| 
+`  ____ ____ ____ _____ `
+ `/ ___/ ___/ ___|_   _|`
+`| |  | |  | |  _  | |  `
+`| |__| |__| |_| | | |  `
+ `\____\____\____| |_| `
