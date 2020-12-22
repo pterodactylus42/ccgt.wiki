@@ -1,6 +1,6 @@
 Welcome to the ccgt wiki!
 
-This tuner originated from some works of Bjørn Roche who inspired me to code audio myself :-)
+This tuning application is designed to be simple, straightforward and intuitive. It needs audio record permission.
 
 What I learned from the newer Tuner Apps available on the market is, they should be intuitive.
 
@@ -11,4 +11,13 @@ A great improvement of yin algorithm compared to just bare fft is, you get less 
 With the downward flowing histogram of pitch, the user gets an intuitive grip on what 
 is going on while in the process of tuning the instrument.
 
+
+
 greetings, and don't forget to play your guitar.
+
+
+  ____ ____ ____ _____ 
+ / ___/ ___/ ___|_   _|
+| |  | |  | |  _  | |  
+| |__| |__| |_| | | |  
+ \____\____\____| |_| 
