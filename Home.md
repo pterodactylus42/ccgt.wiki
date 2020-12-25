@@ -11,6 +11,10 @@ A great improvement of yin algorithm compared to just bare fft is, you get less 
 With the downward flowing histogram of pitch, the user gets an intuitive grip on what 
 is going on while in the process of tuning the instrument.
 
+many thanks to izzy of the fdroid team for support, all of you out there who really want to know what is going on inside your android phone check out his page:
+
+https://android.izzysoft.de/articles.php
+
 
 
 greetings, and don't forget to play your guitar.
