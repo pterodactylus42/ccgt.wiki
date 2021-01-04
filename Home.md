@@ -8,10 +8,12 @@ Instead of just doing fft, this tuner uses the yin implementation from tarsos ds
 
 A great improvement of yin algorithm compared to just bare fft is, you get less false harmonics. Where most tuners fail is recognition of the fundamental pitch of low notes on the guitar. Try this one, most likely it will work if background noise subsides :-)
 
+Additionally, you can choose one of four available pitch tracking algorithms. 
+
 With the downward flowing histogram of pitch, the user gets an intuitive grip on what 
 is going on while in the process of tuning the instrument.
 
-many thanks to izzy of the fdroid team for support, all of you out there who really want to know what is going on inside your android phone check out his page:
+Many thanks to izzy for support, all of you out there who really want to know what is going on inside your android phone check out his page:
 
 https://android.izzysoft.de/articles.php
 
